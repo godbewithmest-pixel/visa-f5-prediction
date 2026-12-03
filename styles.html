@@ -1,0 +1,152 @@
+<style>
+    /* Nền chính xanh than đậm */
+    .stApp {
+        background-color: #0e1726;
+        color: #ffffff;
+    }
+
+    /* Tiêu đề chính nổi khối */
+    .main-title {
+        text-align: center;
+        font-size: 2.3rem;
+        font-weight: 800;
+        color: #ffffff;
+        text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        margin-bottom: 6px;
+        letter-spacing: 0.5px;
+    }
+    .sub-title {
+        text-align: center;
+        font-size: 1.08rem;
+        color: #cbd5e1;
+        margin-bottom: 28px;
+    }
+
+    /* Làm rõ nét toàn bộ chữ nhãn (label) của các ô nhập liệu trên nền tối */
+    label, .stSelectbox label, .stNumberInput label, .stTextInput label {
+        color: #f8fafc !important;
+        font-weight: 600 !important;
+        font-size: 0.96rem !important;
+        letter-spacing: 0.2px;
+        margin-bottom: 4px !important;
+    }
+
+    /* Tăng độ nét chữ bên trong các ô nhập liệu */
+    input, select, div[data-baseweb="select"] > div {
+        font-weight: 600 !important;
+        color: #0f172a !important;
+        border-radius: 10px !important;
+    }
+
+    /* Chữ chú thích nhỏ sáng rõ hơn */
+    .stCaption, small {
+        color: #e2e8f0 !important;
+        font-size: 0.88rem !important;
+    }
+
+    /* Thẻ 3D nổi khối */
+    .card-3d {
+        background: #ffffff;
+        color: #1e293b;
+        border-radius: 22px;
+        padding: 24px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45), 0 5px 15px rgba(0, 0, 0, 0.3);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        margin-bottom: 18px;
+    }
+    .card-3d:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 22px 45px rgba(0, 0, 0, 0.6);
+    }
+
+    /* 4 màu Header cột */
+    .header-pink {
+        background: linear-gradient(135deg, #f43f5e, #e11d48);
+        color: white;
+        padding: 14px 16px;
+        border-radius: 16px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        text-align: center;
+        box-shadow: 0 6px 15px rgba(244, 63, 94, 0.4);
+        margin-bottom: 10px;
+    }
+    .header-green {
+        background: linear-gradient(135deg, #22c55e, #16a34a);
+        color: white;
+        padding: 14px 16px;
+        border-radius: 16px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        text-align: center;
+        box-shadow: 0 6px 15px rgba(34, 197, 94, 0.4);
+        margin-bottom: 10px;
+    }
+    .header-purple {
+        background: linear-gradient(135deg, #a855f7, #7e22ce);
+        color: white;
+        padding: 14px 16px;
+        border-radius: 16px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        text-align: center;
+        box-shadow: 0 6px 15px rgba(168, 85, 247, 0.4);
+        margin-bottom: 10px;
+    }
+    .header-cyan {
+        background: linear-gradient(135deg, #06b6d4, #0284c7);
+        color: white;
+        padding: 14px 16px;
+        border-radius: 16px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        text-align: center;
+        box-shadow: 0 6px 15px rgba(6, 182, 212, 0.4);
+        margin-bottom: 10px;
+    }
+
+    /* Nút bấm 3D */
+    div.stButton > button {
+        background: linear-gradient(135deg, #3b82f6, #2563eb);
+        color: white;
+        border: none;
+        border-radius: 14px;
+        padding: 12px 28px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        box-shadow: 0 6px 0 #1d4ed8, 0 12px 20px rgba(37, 99, 235, 0.4);
+        transition: all 0.15s ease;
+    }
+    div.stButton > button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 0 #1d4ed8, 0 15px 25px rgba(37, 99, 235, 0.5);
+    }
+    div.stButton > button:active {
+        transform: translateY(4px);
+        box-shadow: 0 2px 0 #1d4ed8;
+    }
+
+    /* Thanh điều hướng 3 bước */
+    .step-bar {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    .step-badge {
+        padding: 9px 22px;
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 0.95rem;
+    }
+    .step-active {
+        background: linear-gradient(135deg, #06b6d4, #3b82f6);
+        color: white;
+        box-shadow: 0 4px 15px rgba(6, 182, 212, 0.5);
+    }
+    .step-inactive {
+        background: #1e293b;
+        color: #94a3b8;
+        border: 1px solid #334155;
+    }
+</style>

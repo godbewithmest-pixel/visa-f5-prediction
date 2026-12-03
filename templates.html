@@ -1,0 +1,37 @@
+<!-- TEMPLATE: HEADER_STEPPER -->
+<div class="main-title">{title}</div>
+<div class="sub-title">{subtitle}</div>
+<div class="step-bar">
+    <div class="step-badge {s1}">1. XÁC THỰC TRUY CẬP (로그인)</div>
+    <div class="step-badge {s2}">2. HỒ SƠ THẨM ĐỊNH (정보 입력)</div>
+    <div class="step-badge {s3}">3. BÁO CÁO PHÂN TÍCH AI (예측 결과)</div>
+</div>
+
+<!-- TEMPLATE: LOGIN_CARD -->
+<div class="card-3d">
+    <div class="header-cyan">🔐 CỔNG THẨM ĐỊNH HỒ SƠ VISA F-5 (시스템 로그인)</div>
+    <p style="text-align:center; color:#334155; font-size:0.96rem; margin:8px 0 0 0; line-height:1.5;">
+        Vui lòng nhập thông tin định danh ứng viên để bắt đầu quy trình mô phỏng & đánh giá xác suất định cư vĩnh viễn tại Hàn Quốc.
+    </p>
+</div>
+
+<!-- TEMPLATE: COLUMN_CARD -->
+<div class="card-3d">
+    <div class="{header_class}">{title}<br><small style="color:#f8fafc !important;">{subtitle}</small></div>
+</div>
+
+<!-- TEMPLATE: RESULT_MAIN_CARD -->
+<div class="card-3d" style="text-align:center;">
+    <div class="{badge_class}">{status_text}</div>
+    <div style="font-size: 4.2rem; font-weight: 900; color: #0f172a; margin: 12px 0;">
+        {proba:.1f}%
+    </div>
+    <p style="font-size: 1.05rem; color: #334155; font-weight: 500; line-height: 1.6;">{advice}</p>
+</div>
+
+<!-- TEMPLATE: METRIC_CARD -->
+<div class="card-3d" style="text-align:center;">
+    <div class="{header_class}">{title}</div>
+    <h2 style="color:#0f172a; margin:12px 0; font-weight:800;">{value}</h2>
+    <p style="color:#475569; font-size:0.92rem; margin:0;">{subtext}</p>
+</div>
