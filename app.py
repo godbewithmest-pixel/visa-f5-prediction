@@ -7,13 +7,13 @@ st.set_page_config(page_title="F-5 Visa AI Predictor", page_icon="🇰🇷", lay
 
 @st.cache_resource
 def load_bundle():
-    return joblib.load('visa_f5_bundle.pkl')
+    return joblib.load('models/visa_f5_bundle.pkl')
 
 @st.cache_data
 def load_html_assets():
-    with open('styles.html', 'r', encoding='utf-8') as f:
+    with open('templates/styles.html', 'r', encoding='utf-8') as f:
         styles = f.read()
-    with open('templates.html', 'r', encoding='utf-8') as f:
+    with open('templates/templates.html', 'r', encoding='utf-8') as f:
         raw_templates = f.read()
 
     templates = {}

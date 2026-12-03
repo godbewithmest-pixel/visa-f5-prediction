@@ -31,7 +31,7 @@
 * **⚙️ 자동화된 파생 변수 생성 및 전처리:**
   * 입력된 원천 데이터를 바탕으로 핵심 파생 변수(`savings_won`, `assets_to_income_ratio`, `language_integration_score`)를 실시간 계산하고 `StandardScaler`로 정규화하여 모델에 입력합니다.
 * **🧩 모듈형 아키텍처 (관심사 분리):**
-  * 백엔드 ML 추론 로직(`app.py`), 3D 스타일시트(`styles.html`), HTML 컴포넌트 템플릿(`templates.html`)을 분리하여 유지보수성과 확장성을 높였습니다.
+  * 백엔드 ML 추론 로직 (`app.py`), 3D 스타일시트 (`templates/styles.html`), HTML 컴포넌트 템플릿 (`templates/templates.html`)을 분리하여 유지보수성과 확장성을 높였습니다.
 
 ---
 
