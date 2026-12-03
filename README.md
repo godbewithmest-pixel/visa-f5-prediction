@@ -5,10 +5,7 @@
 
 *신청자의 인적 사항, 체류 이력, 재정 능력 및 법규 준수 데이터를 분석하여 대한민국 영주자격(F-5) 승인 확률을 예측하는 머신러닝 기반 웹 애플리케이션입니다.*
 
-[![Python](https://shields.io)](https://python.org)
-[![Scikit-Learn](https://shields.io)](https://scikit-learn.org)
-[![Streamlit](https://shields.io)](https://streamlit.io)
-[![HTML5/CSS3](https://shields.io)]()
+`🐍 Python 3.12` · `🤖 Scikit-Learn (Random Forest)` · `🚀 Streamlit 3D Web App` · `🎨 HTML5 / CSS3`
 
 </div>
 
@@ -68,7 +65,7 @@ visa-f5-prediction/
 
 ### 1. 저장소 복제 (Clone)
 ```bash
-git clone https://github.com
+git clone https://github.com/godbewithmest-pixel/visa-f5-prediction.git
 cd visa-f5-prediction
 ```
 
